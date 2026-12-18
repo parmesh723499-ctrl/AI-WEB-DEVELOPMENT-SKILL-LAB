@@ -1,0 +1,8 @@
+{
+  "name": "Horizon 20 — Eye Strain Break Timer",
+  "description": "A calm 20-20-20 eye strain break timer with guided rest prompts, gentle chimes, desktop notifications, and daily break tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
